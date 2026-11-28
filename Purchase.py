@@ -1,20 +1,20 @@
 product1 = input("Enter first product name: ")
-price1 = float(input("Enter first product price: "))
+price1 = float(input("Enter a price of first product : "))
 
 product2 = input("Enter second product name: ")
-price2 = float(input("Enter second product price: "))
+price2 = float(input("Enter a price of second product : "))
 
 product3 = input("Enter third product name: ")
-price3 = float(input("Enter third product price: "))
+price3 = float(input("Enter a price of third product : "))
 
 product4 = input("Enter fourth product name: ")
-price4 = float(input("Enter fourth product price: "))
+price4 = float(input("Enter a price of fourth product : "))
 
 total = price1 + price2 + price3 + price4
 
-print("Product 1:", product1, price1)
-print("Product 2:", product2, price2)
-print("Product 3:", product3, price3)
-print("Product 4:", product4, price4)
+print("First Product :", product1, price1)
+print("Second Product :", product2, price2)
+print("Third Product :", product3, price3)
+print("Fourth Product :", product4, price4)
 
-print("Total Purchase Amount:", total)
+print(" The Total Purchase Amount:", total)
